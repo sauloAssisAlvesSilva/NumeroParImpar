@@ -6,7 +6,7 @@ public class NumeroParImpar {
         
         Scanner scanner = new Scanner(System.in);
 
-        // loop de 10 vezes
+        // loop de 5 vezes
         for (int i = 1; i <= 5; i++) {
 
             System.out.println("\nExecução " + i);
